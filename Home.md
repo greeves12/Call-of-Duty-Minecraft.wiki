@@ -8,7 +8,7 @@ Since this is a recoded COD-Warfare, it has been stripped down and rebuilt witho
 
 ## **Directory**
 
-* ### **[Installation](https://github.com/greeves12/COD/wiki/Installation)**
+* ### **[Installation/Setup](https://github.com/greeves12/COD/wiki/Installation-and-Setup)**
 
 * ### **[Commands/Permissions](https://github.com/greeves12/COD/wiki/Commands-and-Permissions)**
 
