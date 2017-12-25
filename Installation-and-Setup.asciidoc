@@ -1,4 +1,3 @@
-# **Installation and Setup**
 
 # **Dependencies**
 ### _First make sure you grab the dependencies before continuing_
