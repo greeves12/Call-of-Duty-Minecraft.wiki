@@ -1,11 +1,11 @@
 # **Directory**
 
-### **Home**
+### **[Home](https://github.com/greeves12/COD/wiki)**
 
-### **Installation**
+### **[Installation](https://github.com/greeves12/COD/wiki/Installation)**
 
-### **Commands/Permissions**
+### **[Commands/Permissions](https://github.com/greeves12/COD/wiki/Commands-and-Permissions)**
 
-### **Credits**
+### **[Credits](https://github.com/greeves12/COD/wiki/Credits)**
 
-### **Downloads**
+### **[Downloads](https://github.com/greeves12/COD/releases)**
