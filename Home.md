@@ -8,10 +8,10 @@ Since this is a recoded COD-Warfare, it has been stripped down and rebuilt witho
 
 ## **Directory**
 
-### **Installation**
+* ### **Installation**
 
-### **Commands/Permissions**
+* ### **Commands/Permissions**
 
-## **Credits**
+* ## **Credits**
 
 
