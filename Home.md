@@ -12,8 +12,8 @@ Since this is a recoded COD-Warfare, it has been stripped down and rebuilt witho
 
 * ### **[Commands/Permissions](https://github.com/greeves12/COD/wiki/Commands-and-Permissions)**
 
-* ## **[Credits](https://github.com/greeves12/COD/wiki/Credits)**
+* ### **[Credits](https://github.com/greeves12/COD/wiki/Credits)**
 
-* ## **[Downloads](https://github.com/greeves12/COD/releases)**
+* ### **[Downloads](https://github.com/greeves12/COD/releases)**
 
 
