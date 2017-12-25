@@ -1,4 +1,4 @@
-# Welcome to the COD wiki!
+[Commands/Permissions](https://github.com/greeves12/COD/wiki/Commands-and-Permissions)# Welcome to the COD wiki!
 
 ## **Introduction:**
 I remember when COD-Warfare was originally released on the Bukkit-Dev website, and as time continued on the plugin grew and grew. Unfortunately, the author CentrumGuy has stopped developing it, however I have taken on the responsibility of a recoded version that you can download, free of charge, here!
@@ -10,10 +10,10 @@ Since this is a recoded COD-Warfare, it has been stripped down and rebuilt witho
 
 * ### **[Installation](https://github.com/greeves12/COD/wiki/Installation)**
 
-* ### **Commands/Permissions**
+* ### **[Commands/Permissions](https://github.com/greeves12/COD/wiki/Commands-and-Permissions)**
 
-* ## **Credits**
+* ## **[Credits](https://github.com/greeves12/COD/wiki/Credits)**
 
-* ## **Downloads**
+* ## **[Downloads](https://github.com/greeves12/COD/releases)**
 
 
