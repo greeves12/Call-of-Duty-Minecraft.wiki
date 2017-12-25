@@ -1,1 +1,1 @@
-CopyRight © 2017 tatemylove/greeves12. All Rights Reserved.
+Copyright © 2017 tatemylove/greeves12. All Rights Reserved.
