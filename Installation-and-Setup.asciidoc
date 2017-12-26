@@ -1,75 +1,18 @@
+# **Hello!**
 
+**If you're new to COM: Warfare, please look through all of the setup tutorials below to familiarize yourself with the plugin. If you already have experience with COM: Warfare, please look through the basics as this has been changed from the original plugin!**
+ 
 # **Dependencies**
-### _First make sure you grab the dependencies before continuing_
 * **https://www.spigotmc.org/resources/protocollib.1997/[ProtocolLib]**
 * **https://dev.bukkit.org/projects/crackshot[Crackshot]**
 * **https://www.spigotmc.org/resources/swift-economy-mysql-api.50208/[SwiftEconomy]**
 * **https://dev.bukkit.org/projects/citizens[Citizens 2]**
 
-# **Setting Up**
+# **Directory**
 
-## **Step 1**
-_The plugin will be disabled by default, this is intention to avoid errors, to get it working you need to do a few checklist things indicated below_
+**It is recommended for everyone to familiarize yourself with the plugin before attempting to set it up as there are many additional steps**
 
-### **Setting the Lobby**
-To do this head over to where you'd like to set the lobby and type **/cod setlobby**
-
-## **Step 2**
-
-### **Creating Arenas**
-**_Available GameModes are TDM_**
- 
-After setting your lobby, you can now create your first arena. 
-To do this type **/cod create <name> <gamemode>**
-
-## **Step 3**
-
-### **Set the Spawns**
-
-After making your arena it should give you an ID for that arena, this is important so remember it!
-
-Head over to where you want your spawn to be an type **/cod set <ID> <red/blue>**
-
-## **Step 4**
-
-### **Enabling the plugin**
-
-After creating an arena, setting the spawns and lobby, you can now and type **/cod enable**. If you've done everything correctly it should tell you the plugin is enabled and ready to use type **/cod join** to join the lobby!
-
-# **Creating Guns**
-
-## **Step 1**
-
-Once you have the plugin setup, you can create guns to use. To get started type **/cod make**. It will give you a format to fill in, look below for an example!
-
-**/cod make primary wooden_hoe FirstGun snow_ball 6 Firstgun-Ammo 3 100**
-
-_NOTE: The cost doesn't matter if you aren't using my SwiftEconomy plugin, just enter a random amount if you aren't running SwiftEconomy_  
-
-## **Step 2**
-
-### **Part 1**
-
-Once you have your gun created, you can now access it in the Test-Gun GUI or the Buy-Gun GUI. Access it with **/cod tryguns** or **/cod buy**
-
-### **Part 2**
-
-You need to access the crackshot "default_weapons" config and enter the name of the gun you created, with the ID of the material and the material ID of the ammo as well, then you can now use the weapon in-game or on the gun-range.  
-
-# **Citizens 2 NPC's**
-
-## **Step 1**
-
-To use Citizens NPC's, first edit the COM: Warfare's config to you liking (You can change the names and entity types of the NPC's). Once you're happy with it you can now type **/cod npc <join, gunrange, or leave)** Right clicking on these NPC's will trigger a function you chose.
-
-# **Editing Messages/Scoreboard**
-
-## **Step 1**
-
-As of now the scoreboard lines aren't configurable, however, you can edit the name of the scoreboard. To do this proceed to COM: Warfare's config and look for the "lobbyboard-name" and "gameboard-name", edit these to your liking, then save and type **/cod reload**. You can now type **/cod join** to test out your new scoreboard!
-
-# **BungeeCord**
-
-## **Step 1**
-
-If you wish to use BungeeCord with this plugin, I suggest turning on MySQL and auto-join as well in the config. To enable BungeeCord, open the config and look for the "BungeeCord" section, then turn "Enabled" from false to true. Now change the fallback-server to the server you wish the players go to when the game ends or they leave the lobby/game.
+* **https://github.com/greeves12/COD/wiki/Setup[Setting Up] ~ Learn how to setup COM: Warfare**
+* **https://github.com/greeves12/COD/wiki/Crackshot[Crackshot]~ Learn how to setup Crackshot with COM: Warfare**
+* **https://github.com/greeves12/COD/wiki/Economy[SwiftEconomy]~ Learn how to setup SwiftEconomy with COM: Warfare**
+* **https://github.com/greeves12/COD/wiki/Citizens-2[Citizens 2] ~ Learn how to setup Citizens 2 with COM: Warfare**
