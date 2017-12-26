@@ -6,6 +6,18 @@ I remember when COD-Warfare was originally released on the Bukkit-Dev website, a
 ## **Whats new?** 
 Since this is a recoded COD-Warfare, it has been stripped down and rebuilt without the static abuse and improved optimization. I've also added a better MySQL system with stats, Economy implementation, BungeeCord, Citizens 2 NPC's and Crackshot. However, this plugin is similar in many ways to the original but some things have been improved and changed!
 
+## **Features**
+* **Economy**
+* **MySQL**
+* **Unique No Flicker Scoreboard**
+* **EXP and Leveling system**
+* **Crackshot Support**
+* **Multiple Gamemodes**
+* **Citizens 2 NPC's**
+* **Interactive Signs**
+* **Clickable and Hover Messages**
+* **Constantly Updated and Free**
+
 ## **Directory**
 
 * ### **[Installation/Setup](https://github.com/greeves12/COD/wiki/Installation-and-Setup)**
