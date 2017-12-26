@@ -28,4 +28,6 @@ Since this is a recoded COD-Warfare, it has been stripped down and rebuilt witho
 
 * ### **[Downloads](https://github.com/greeves12/COD/releases)**
 
+_If something isn't correct or just have a question shoot me an email (tategreeves@gmail.com)_
+
 
