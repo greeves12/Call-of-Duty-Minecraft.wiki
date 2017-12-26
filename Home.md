@@ -1,6 +1,6 @@
 # Welcome to the COD wiki!
 
-## **Introduction:**
+## **Introduction**
 I remember when COD-Warfare was originally released on the Bukkit-Dev website, and as time continued on the plugin grew and grew. Unfortunately, the author CentrumGuy has stopped developing it, however I have taken on the responsibility of a recoded version that you can download, free of charge, here!
 
 ## **Whats new?** 
