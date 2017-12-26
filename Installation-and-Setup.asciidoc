@@ -16,3 +16,5 @@
 * **https://github.com/greeves12/COD/wiki/Crackshot[Crackshot]~ Learn how to setup Crackshot with COM: Warfare**
 * **https://github.com/greeves12/COD/wiki/Economy[SwiftEconomy]~ Learn how to setup SwiftEconomy with COM: Warfare**
 * **https://github.com/greeves12/COD/wiki/Citizens-2[Citizens 2] ~ Learn how to setup Citizens 2 with COM: Warfare**
+
+**_NOTE: Something doesn't seem right or is wrong, shoot me an email (tategreeves@gmail.com)_**
