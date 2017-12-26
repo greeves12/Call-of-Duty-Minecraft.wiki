@@ -8,7 +8,7 @@ To use signs, please make sure you're opped or have the permission node **cod.ma
 
 **[COD]** ~ _First Line_
 
-**type** ~_Type of sign (Second line), available choices are **join, leave, testguns, kit_
+**type** ~_Type of sign (Second line), available choices are **join, leave, testguns, kit**_
 
 If you've done it correctly the sign should update and you should be able to right click it! 
 
