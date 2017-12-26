@@ -16,4 +16,4 @@
 * **https://github.com/greeves12/COD/wiki/Crackshot[Crackshot]~ Learn how to setup Crackshot with COM: Warfare**
 * **https://github.com/greeves12/COD/wiki/Economy[SwiftEconomy]~ Learn how to setup SwiftEconomy with COM: Warfare**
 * **https://github.com/greeves12/COD/wiki/Citizens-2[Citizens 2] ~ Learn how to setup Citizens 2 with COM: Warfare**
-* **https://github.com/greeves12/COD/wiki/Signs[Signs]**
+* **https://github.com/greeves12/COD/wiki/Signs[Signs] ~ Learn how to use signs with COM: Warfare**
