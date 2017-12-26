@@ -1,6 +1,6 @@
-**In this section I will be showing you how to setup COM: Warfare with Crackshot, please follow the steps accordingly**
-
 # **Creating Guns**
+
+**In this section I will be showing you how to setup COM: Warfare with Crackshot, please follow the steps accordingly**
 
 ## **Step 1**
 
