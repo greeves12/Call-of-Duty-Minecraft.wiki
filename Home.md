@@ -16,6 +16,7 @@ Since this is a recoded COD-Warfare, it has been stripped down and rebuilt witho
 * **Citizens 2 NPC's**
 * **Interactive Signs**
 * **Clickable and Hover Messages**
+* **BungeeCord**
 * **Constantly Updated and Free**
 
 ## **Directory**
