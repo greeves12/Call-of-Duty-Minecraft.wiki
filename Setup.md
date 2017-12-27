@@ -24,7 +24,7 @@ After making your arena it should give you an ID for that arena, this is importa
 
 Head over to where you want your spawn to be an type 
 
-**/cod set ID <red/blue>**
+**/cod set <id> <red/blue>**
 
 ## **Step 4**
 
