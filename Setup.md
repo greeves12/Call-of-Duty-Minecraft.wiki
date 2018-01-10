@@ -3,7 +3,7 @@
 **If you're just downloading COM: Warfare or just need a refresher, please look through the following steps as the plugin will be disabled by default**
 
 ## **Step 1**
-_The plugin will be disabled by default, this is intention to avoid errors, to get it working you need to do a few checklist things indicated below_
+_The plugin will be disabled by default, this is intentional to avoid errors, to get it working you need to do a few checklist things indicated below_
 
 ### **Setting the Lobby**
 To do this head over to where you'd like to set the lobby and type **/cod setlobby**
