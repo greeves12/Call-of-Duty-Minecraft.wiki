@@ -1,1 +1,1 @@
-Copyright © 2018 tatemylove/greeves12. All Rights Reserved.
+Copyright © 2018 Tate Greeves. All Rights Reserved.
