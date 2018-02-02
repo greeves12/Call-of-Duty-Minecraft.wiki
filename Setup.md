@@ -11,7 +11,7 @@ To do this head over to where you'd like to set the lobby and type **/cod setlob
 ## **Step 2**
 
 ### **Creating Arenas**
-**_Available GameModes are TDM_**
+**_Available GameModes are TDM, INF (Infected), KC (Kill Confirmed)_**
  
 After setting your lobby, you can now create your first arena. 
 To do this type **/cod create <name> <gamemode>**
