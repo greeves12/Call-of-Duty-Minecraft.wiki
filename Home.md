@@ -8,6 +8,7 @@ Since COD 2.0 is a recode of the original, I've implemented many game changing f
 
 ## **Features**
 * **Economy**
+* **Filtered Chat**
 * **MySQL (Will be fully implemented at a later date)**
 * **Game ScoreBoard and Boss Bar**
 * **EXP, Prestige and Leveling system**
