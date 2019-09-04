@@ -11,20 +11,36 @@ To do this head over to where you'd like to set the lobby and type **/cod setlob
 ## **Step 2**
 
 ### **Creating Arenas**
-**_Available GameModes are TDM, INF (Infected), KC (Kill Confirmed)_**
+**_Available GameModes are TDM, INF (Infected), KC (Kill Confirmed), CTF(Capture the flag) and FFA (Free for All)_**
  
 After setting your lobby, you can now create your first arena. 
 To do this type **/cod create <name> <gamemode>**
 
-## **Step 3**
+## **Step 3A**
 
 ### **Set the Spawns**
 
-After making your arena it should give you an ID for that arena, this is important so remember it!
+This does not apply to the FFA gamemode! See below. If you are setting up a CTF mode, see Step 3C as well.
 
 Head over to where you want your spawn to be an type 
 
-**/cod set id <red/blue>**
+**/cod set <arenaname> <red/blue>**
+
+## **Step 3B**
+
+### **Set the Spawns for FFA**
+
+To ensure that free for all works you need to have as many spawns as maximum players that can be in the game. You can have more spawns than players though. 
+
+/cod set <arena name>
+
+## **Step 3C**
+
+### **Set the Flag Spawns for CTF**
+
+For CTF to work you need to set the flag spawns
+
+/cod setflag <arena name> <blue/red>
 
 ## **Step 4**
 
