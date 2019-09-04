@@ -11,5 +11,5 @@
 **It is recommended for everyone to familiarize yourself with the plugin before attempting to set it up as there are many additional steps**
 
 * **https://github.com/greeves12/COD/wiki/Setup[Setting Up] ~ Learn how to setup COM: Warfare**
-* **https://github.com/greeves12/COD/wiki/QualityArmory[QualityArmory]~ Learn how to setup Crackshot with COM: Warfare**
+* **https://github.com/greeves12/COD/wiki/QualityArmory[QualityArmory]~ Learn how to setup weapons with COM: Warfare**
 * **https://github.com/greeves12/COD/wiki/Economy[SwiftEconomy]~ Learn how to setup SwiftEconomy with COM: Warfare**
