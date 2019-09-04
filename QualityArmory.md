@@ -1,4 +1,4 @@
-##**First Steps**
+## **First Steps**
 In order to create your own weapons you will need to first create one in QualityArmory. Make sure you remember the name of the weapon you just created as you will need to remember that.
 
 For this example we will be using the preset ak47 weapon from QualityArmory.
