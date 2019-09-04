@@ -4,3 +4,5 @@
 
 * **cod.admin** ~ _Administrator commands_
 * **cod.player** ~ _Player commands_
+
+_To view commands, use /cod help
