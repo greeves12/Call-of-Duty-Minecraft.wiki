@@ -1,21 +1,20 @@
-# Welcome to the COD wiki!
+# Welcome to the COD 2.0 wiki!
 
 ## **Introduction**
 I remember when COD-Warfare was originally released on the Bukkit-Dev website, and as time continued on the plugin grew and grew. Unfortunately, the author CentrumGuy has stopped developing it, however I have taken on the responsibility of a recoded version that you can download, free of charge, here!
 
 ## **Whats new?** 
-Since this is a recoded COD-Warfare, it has been stripped down and rebuilt without the static abuse and improved optimization. I've also added a better MySQL system with stats, Economy implementation, BungeeCord, Citizens 2 NPC's and Crackshot. However, this plugin is similar in many ways to the original but some things have been improved and changed!
+Since COD 2.0 is a recode of the original, I've implemented many game changing features and optimizations. Whether you're running a bungeecord network, or using just a single server, COD makes sure to work perfectly to accommodate your server's needs.
 
 ## **Features**
 * **Economy**
-* **MySQL**
-* **Unique No Flicker Scoreboard**
-* **EXP and Leveling system**
-* **Crackshot Support**
+* **MySQL (Will be fully implemented at a later date)**
+* **Game ScoreBoard and Boss Bar**
+* **EXP, Prestige and Leveling system**
+* **QualityArmory Support**
 * **Multiple Gamemodes**
-* **Citizens 2 NPC's**
-* **Interactive Signs**
-* **Clickable and Hover Messages**
+* **Multi-Arena instances supported**
+* **Create up to 5 custom classes**
 * **BungeeCord**
 * **Constantly Updated and Free**
 
