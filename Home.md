@@ -24,8 +24,6 @@ Since COD 2.0 is a recode of the original, I've implemented many game changing f
 
 * ### **[Commands/Permissions](https://github.com/greeves12/COD/wiki/Commands-and-Permissions)**
 
-* ### **[Credits](https://github.com/greeves12/COD/wiki/Credits)**
-
 * ### **[Downloads](https://github.com/greeves12/COD/releases)**
 
 _If something isn't correct or just have a question shoot me an email (tategreeves@gmail.com)_
