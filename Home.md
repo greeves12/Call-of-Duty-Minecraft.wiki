@@ -13,7 +13,7 @@ Since COD 2.0 is a recode of the original, I've implemented many game changing f
 * **EXP, Prestige and Leveling system**
 * **QualityArmory Support**
 * **Multiple Gamemodes**
-* **Multi-Arena instances supported**
+* **Simultaneous arenas supported**
 * **Create up to 5 custom classes**
 * **BungeeCord**
 * **Constantly Updated and Free**
