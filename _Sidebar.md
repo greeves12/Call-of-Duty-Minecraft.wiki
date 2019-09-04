@@ -10,3 +10,5 @@
 ### **[Commands/Permissions](https://github.com/greeves12/COD/wiki/Commands-and-Permissions)**
 
 ### **[Downloads](https://github.com/greeves12/COD/releases)**
+
+### **[API](https://github.com/greeves12/COD/wiki/api)**
