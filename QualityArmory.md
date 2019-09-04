@@ -1,7 +1,7 @@
 ## **Step 1**
 In order to create your own weapons you will need to first create one in QualityArmory. Make sure you remember the name of the weapon you just created as you will need to remember that.
 
-** _For this example we will be using the preset ak47 weapon from QualityArmory._
+** _For this example we will be using the preset ak47 weapon from QualityArmory._ **
 
 ## **Step 2**
 Next you will need to create your weapon in COD plugin. To do so use the command /cod make ak47 primary 0 1 dirt
