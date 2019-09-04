@@ -4,7 +4,7 @@
 
 ### **[Installation/Setup](https://github.com/greeves12/COD/wiki/Installation-and-Setup)**
 * **[Main Setup](https://github.com/greeves12/COD/wiki/Setup)**
-* **[Crackshot](https://github.com/greeves12/COD/wiki/Crackshot)**
+* **[QualityArmory](https://github.com/greeves12/COD/wiki/Crackshot)**
 * **[SwiftEconomy](https://github.com/greeves12/COD/wiki/Economy)**
 * **[Citizens 2](https://github.com/greeves12/COD/wiki/Citizens-2)**
 * **[Signs](https://github.com/greeves12/COD/wiki/Signs)**
