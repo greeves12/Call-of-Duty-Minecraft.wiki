@@ -22,7 +22,7 @@ Since COD 2.0 is a recode of the original, I've implemented many game changing f
 * **Constantly Updated and Free**
 
 ## **Dependencies**
-* **(https://www.spigotmc.org/resources/quality-armory.47561/)[QualityArmory]
+* **[QualityArmory](https://www.spigotmc.org/resources/quality-armory.47561/)**
 
 ## **Directory**
 
