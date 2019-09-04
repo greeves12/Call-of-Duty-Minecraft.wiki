@@ -1,0 +1,10 @@
+##**First Steps**
+In order to create your own weapons you will need to first create one in QualityArmory. Make sure you remember the name of the weapon you just created as you will need to remember that.
+
+For this example we will be using the preset ak47 weapon from QualityArmory.
+
+Next you will need to create your weapon in COD plugin. To do so use the command /cod make ak47 primary 0 1 dirt
+
+In the first field the name was ak47, the second field was primary because this is a primary weapon, the third field is set to 0 as we do NOT want to charge a player money to buy the weapon (you can set this to whatever value you would like, however you need swifteconomy). The fourth field is set to 1 as this gun is unlocked at level 1 and last is the material we want to be shown in the GUI, for this example I set it to dirt.
+
+Now that you have your gun set up you should be able to see the weapon in the buy guns menu. Access it with either right clicking the compass in the cod lobby or use the command /cod buy
