@@ -2,36 +2,5 @@
 
 **_Commands will be indicated on the left, permission nodes will be in the middle and the description will be on the right_**
 
-* **/cod join** ~ **cod.join** ~ _Allows the player to join the lobby_
-
-* **/cod leave** ~ **cod.leave** ~ _Allows the player to leave the lobby_
-
-* **/cod help** ~ **cod.help** ~ _Allows the player to access the help menu_
-
-* **/cod setlobby** ~ **cod.setlobby** ~ _Allows the player to set the lobby_
-
-* **/cod lobby** ~ **cod.lobby** ~ _Allows the player to teleport to the lobby (Not when ingame)_
-
-* **/cod create** ~ **cod.create** ~ _Allows the player to create an arena_
-
-* **/cod delete** ~ **cod.delete** ~ _Allows the player to delete an arena_
-
-* **/cod set** ~ **cod.setspawn** ~ _Allows the player to set spawns for the teams_
-
-* **/cod enable** ~ **cod.enable** ~ _Allows the player to enable the plugin_
-
-* **/cod tryguns** ~ **cod.tryguns** ~ _Allows the player to try guns_
-
-* **/cod kit** ~ **cod.kits** ~ _Allows the player to change their kits (From owned weapons)_
-
-* **/cod reload** ~ **cod.reload** ~ _Allows the player to reload the configs_
-
-* **/cod make** ~ **cod.makegun** ~ _Allows the player to make a gun (Primary or Secondary)_
-
-* **/cod deletegun** ~ **cod.deletegun** ~ _Allows the player to delete a gun_
-
-* **/cod npc** ~ **cod.npc** ~ _Allows the player to make an NPC_
-
-* **/cod buy** ~ **cod.buyguns** ~ _Allows the player to buy weapons_
-
-* **cod.makesigns** ~ _Allows the player to make a sign (Join, Leave, Kits)
+* **cod.admin** ~ _Administrator commands_
+* **cod.player** ~ _Player commands_
