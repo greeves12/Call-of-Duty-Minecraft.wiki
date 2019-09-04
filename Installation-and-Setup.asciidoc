@@ -3,7 +3,7 @@
 **If you're new to COM: Warfare, please look through all of the setup tutorials below to familiarize yourself with the plugin. If you already have experience with COM: Warfare, please look through the basics as this has been changed from the original plugin!**
  
 # **Dependencies**
-* **https://www.spigotmc.org/resources/quality-armory.47561/**
+* **https://www.spigotmc.org/resources/quality-armory.47561/[QualityArmory]**
 * **https://www.spigotmc.org/resources/swift-economy-mysql-api.50208/[SwiftEconomy]** (Optional)
 
 # **Directory**
