@@ -24,7 +24,7 @@ This does not apply to the FFA gamemode! See below. If you are setting up a CTF 
 
 Head over to where you want your spawn to be an type 
 
-**/cod setspawn <arenaname> <red/blue>**
+**/cod setspawn [arenaname] <red/blue>**
 
 ## **Step 3B**
 
@@ -32,7 +32,7 @@ Head over to where you want your spawn to be an type
 
 To ensure that free for all works you need to have as many spawns as maximum players that can be in the game. You can have more spawns than players though. 
 
-/cod setspawn <arena name>
+/cod setspawn [arena name]
 
 ## **Step 3C**
 
@@ -40,7 +40,7 @@ To ensure that free for all works you need to have as many spawns as maximum pla
 
 For CTF to work you need to set the flag spawns
 
-/cod setflag <arena name> <blue/red>
+/cod setflag [arena name] <blue/red>
 
 ## **Step 4**
 
