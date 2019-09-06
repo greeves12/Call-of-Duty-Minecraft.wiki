@@ -32,7 +32,7 @@ Head over to where you want your spawn to be an type
 
 To ensure that free for all works you need to have as many spawns as maximum players that can be in the game. You can have more spawns than players though. 
 
-/cod setspawn [arena name]
+**/cod setspawn [arena name]**
 
 ## **Step 3C**
 
