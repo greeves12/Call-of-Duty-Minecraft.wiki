@@ -4,4 +4,4 @@
 
 ## **Step 1**
 
-Once you have SwiftEconomy, open the COM: Warfare config.yml and find the "Economy Section". From there you can alter the "win amount", "lose amount", "death amount" to your liking. Once you're happy with it you can now save and type **/cod reload**
+Swift economy has not been fully implemented other than purchasing weapons and perks. Will update this page when new information has arised.
