@@ -1,11 +1,3 @@
-# **Hello!**
-
-**If you're new to COM: Warfare, please look through all of the setup tutorials below to familiarize yourself with the plugin. If you already have experience with COM: Warfare, please look through the basics as this has been changed from the original plugin!**
- 
-# **Dependencies**
-* **https://www.spigotmc.org/resources/quality-armory.47561/[QualityArmory]**
-* **https://www.spigotmc.org/resources/swift-economy-mysql-api.50208/[SwiftEconomy]** (Optional)
-
 # **Table of Contents**
 
 **It is recommended for everyone to familiarize yourself with the plugin before attempting to set it up as there are many additional steps**
@@ -13,3 +5,7 @@
 * **https://github.com/greeves12/COD/wiki/Setup[Create Arenas, Set Spawns and Set Lobby] ~ Learn how to setup COM: Warfare**
 * **https://github.com/greeves12/COD/wiki/QualityArmory[QualityArmory]~ Learn how to setup weapons with COM: Warfare**
 * **https://github.com/greeves12/COD/wiki/Economy[SwiftEconomy]~ Learn how to setup SwiftEconomy with COM: Warfare**
+
+# **Dependencies**
+* **https://www.spigotmc.org/resources/quality-armory.47561/[QualityArmory]**
+* **https://www.spigotmc.org/resources/swift-economy-mysql-api.50208/[SwiftEconomy]** (Optional)
