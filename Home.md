@@ -21,10 +21,7 @@ Since COD 2.0 is a recode of the original, I've implemented many game changing f
 * **BungeeCord**
 * **Constantly Updated and Free**
 
-## **Dependencies**
-### * **[QualityArmory](https://www.spigotmc.org/resources/quality-armory.47561/)**
-
-## **Directory**
+## **Table of Contents**
 
 * ### **[Installation/Setup](https://github.com/greeves12/COD/wiki/Installation-and-Setup)**
 
@@ -32,6 +29,7 @@ Since COD 2.0 is a recode of the original, I've implemented many game changing f
 
 * ### **[Downloads](https://github.com/greeves12/COD/releases)**
 
+## **Dependencies**
+* ### **[QualityArmory](https://www.spigotmc.org/resources/quality-armory.47561/)**
+
 _If something isn't correct or just have a question shoot me an email (tategreeves@gmail.com)_
-
-
