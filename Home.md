@@ -22,7 +22,6 @@ Since COD 2.0 is a recode of the original, I've implemented many game changing f
 * **Constantly Updated and Free**
 
 ## **Table of Contents**
-
 * ### **[Installation/Setup](https://github.com/greeves12/COD/wiki/Installation-and-Setup)**
 
 * ### **[Commands/Permissions](https://github.com/greeves12/COD/wiki/Commands-and-Permissions)**
