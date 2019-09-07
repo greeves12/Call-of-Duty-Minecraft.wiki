@@ -28,7 +28,7 @@ Head over to where you want your spawn to be an type
 
 ## **Step 3B**
 
-### **Set the Spawns for FFA**
+### **Set the Spawns for FFA and Gun Game**
 
 To ensure that free for all works you need to have as many spawns as maximum players that can be in the game. You can have more spawns than players though. 
 
