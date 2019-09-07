@@ -10,12 +10,12 @@
 * **CODEndEvent** ~_When a game ends_
 
 ## **Achievement API**
-**If you want to create some of your own achievements, simply call AchievementAPI (Each method is static so there is no instance creating required on your end)
+**If you want to create some of your own achievements, simply call AchievementAPI (Each method is static so there is no instance creating required on your end)**
 
 ## **Level API**
-**COD handles the leveling and prestige system itself. However, you can get the level, prestige, exp as well as setting each of them respectively. Simply call LevelRegistryAPI (Each method is static so there is no instance creating required on your end)
+**COD handles the leveling and prestige system itself. However, you can get the level, prestige, exp as well as setting each of them respectively. Simply call LevelRegistryAPI (Each method is static so there is no instance creating required on your end)**
 
 ## **Kills, Deaths and Wins API**
-**COD handles kills, deaths and wins itself. However, you can get the kills, deaths, wins as well as setting each of them respectively. Simply call RegistryAPI (Each method is static so there is no instance creating required on your end)
+**COD handles kills, deaths and wins itself. However, you can get the kills, deaths, wins as well as setting each of them respectively. Simply call RegistryAPI (Each method is static so there is no instance creating required on your end)**
 
 
