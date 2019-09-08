@@ -1,6 +1,6 @@
 ## **Step 1**
 
-Create your arena with the command **_/cod create [name] TDM_**
+Create your arena with the command **_/cod create [name] CTF_**
 
 ## **Step 2**
 
