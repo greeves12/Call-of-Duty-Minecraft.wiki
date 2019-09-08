@@ -21,4 +21,6 @@ Here is a selection of available game modes that you can create.
 * **[Gun Game](https://github.com/greeves12/COD/wiki/Gun-Game-Setup)**
 * **[One in the Chamber](https://github.com/greeves12/COD/wiki/One-in-the-Chamber-Setup)**
 
+**Once you have the lobby set and at least one arena created you can now type the command _/cod enable_**
+
 
