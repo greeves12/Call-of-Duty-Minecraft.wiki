@@ -1,5 +1,5 @@
 ## **Step 1**
-Create your arena with the command **_/cod create [name] TDM_**
+Create your arena with the command **_/cod create [name] FFA_**
 
 ## **Step 2**
 **_IMPORTANT:_ You will need to make sure you set spawns greater or equal to the amount of max-players in the config.yml**
