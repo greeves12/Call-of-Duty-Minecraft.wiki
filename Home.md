@@ -1,7 +1,7 @@
 # Welcome to the COD 2.0 wiki!
 
 ## **Introduction**
-If you are still using the old plugin, you will need to save and delete all files. This is required due to improvements with the file saving systems. 
+If you are still using the old plugin (Versions less than 2.0.0), you will need to save and delete all files. This is required due to improvements with the file saving systems. 
 
 ## **Whats new?** 
 Since COD 2.0 is a recode of the original, I've implemented many game changing features and optimizations. Whether you're running a bungeecord network, or using just a single server, COD makes sure to work perfectly to accommodate your server's needs.
