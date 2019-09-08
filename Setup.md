@@ -10,40 +10,15 @@ To do this head over to where you'd like to set the lobby and type **/cod setlob
 
 ## **Step 2**
 
-### **Creating Arenas**
-**_Available GameModes are TDM, INF (Infected), KC (Kill Confirmed), CTF(Capture the flag) and FFA (Free for All), GUN (Gun Game)_**
- 
-After setting your lobby, you can now create your first arena. 
-To do this type **/cod create <name> <gamemode>**
+### **Creating Arena's**
+Here is a selection of available game modes that you can create.
 
-## **Step 3A**
+* **[TDM](https://github.com/greeves12/COD/wiki/TDM-Setup)**
+* **[Kill Confirmed](https://github.com/greeves12/COD/wiki/Kill-Confirmed-Setup)**
+* **[Free for All](https://github.com/greeves12/COD/wiki/Free-for-All-Setup)**
+* **[Capture the Flag](https://github.com/greeves12/COD/wiki/Capture-the-Flag-Setup)**
+* **[Infected](https://github.com/greeves12/COD/wiki/Infected-Setup)**
+* **[Gun Game](https://github.com/greeves12/COD/wiki/Gun-Game-Setup)**
+* **[One in the Chamber](https://github.com/greeves12/COD/wiki/One-in-the-Chamber-Setup)**
 
-### **Set the Spawns**
 
-This does not apply to the FFA gamemode! See below. If you are setting up a CTF mode, see Step 3C as well.
-
-Head over to where you want your spawn to be an type 
-
-**/cod setspawn [arenaname] <red/blue>**
-
-## **Step 3B**
-
-### **Set the Spawns for FFA and Gun Game**
-
-To ensure that free for all works you need to have as many spawns as maximum players that can be in the game. You can have more spawns than players though. 
-
-**/cod setspawn [arena name]**
-
-## **Step 3C**
-
-### **Set the Flag Spawns for CTF**
-
-For CTF to work you need to set the flag spawns
-
-/cod setflag [arena name] <blue/red>
-
-## **Step 4**
-
-### **Enabling the plugin**
-
-After creating an arena, setting the spawns and lobby, you can now and type **/cod enable**. If you've done everything correctly it should tell you the plugin is enabled and ready to use type **/cod join** to join the lobby!
